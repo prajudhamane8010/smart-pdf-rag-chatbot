@@ -150,3 +150,6 @@ Both models can run locally, although the embedding model is downloaded from Hug
 
 GitHub: https://github.com/prajudhamane8010
 
+## 📸 Demo
+
+![Smart PDF Chatbot Demo](chatbot-demo.png)
